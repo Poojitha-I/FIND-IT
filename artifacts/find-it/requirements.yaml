@@ -1,0 +1,22 @@
+packages:
+  "framer-motion": "For smooth camera scanning animations, page transitions, and UI micro-interactions"
+  "react-hook-form": "For robust form state management in login, signup, and community posts"
+  "@hookform/resolvers": "For zod validation integration with react-hook-form"
+  "date-fns": "For formatting scan history and community post dates"
+  "clsx": "For conditional class name merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/find-it/public/images/logo.png"
+    description: "Minimalist, modern logo for an app called 'FIND IT'. A stylized magnifying glass morphing into a leaf shape. Deep green (#2E7D32) and amber yellow (#FFC107) accents on a transparent background, high quality, vector style."
+    aspect_ratio: "1:1"
+  - path: "artifacts/find-it/public/images/empty-history.png"
+    description: "A cute, stylized 3D illustration of an empty transparent box or a clear desk with a magnifying glass resting on it, indicating no items have been scanned yet. Soft green pastel tones, clean minimal background."
+    aspect_ratio: "1:1"
+  - path: "artifacts/find-it/public/images/splash-bg.png"
+    description: "Abstract, soft gradient background featuring deep forest green blending into light sage green, with subtle organic curved shapes and soft light leaks, creating a calm, premium, professional feeling."
+    aspect_ratio: "9:16"
+
+notes:
+  - "Using @workspace/api-client-react for TanStack Query hooks"
+  - "Guest mode implemented via local state in AuthContext since API requires auth for some endpoints. Guests might fail on POST requests, which is acceptable per requirements (history saves only locally for guests)."

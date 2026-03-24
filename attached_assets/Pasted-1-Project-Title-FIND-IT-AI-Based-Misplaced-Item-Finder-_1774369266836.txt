@@ -1,0 +1,470 @@
+1. 📌 Project Title
+FIND IT – AI-Based Misplaced Item Finder Application
+
+2. 🧩 Problem Statement
+Context
+In everyday environments such as homes, offices, and personal spaces, people often misplace essential items like mobile phones, wallets, keys, earbuds, and watches. These items are usually present in the surroundings but are overlooked due to clutter, distraction, or urgency.
+
+Problem
+Items are visible but not noticed
+
+Cluttered environments reduce visibility
+
+Users panic and lose focus while searching
+
+Manual searching wastes time
+
+No intelligent system to guide attention
+
+Lack of reliable detection assistance
+
+Impact
+Time wastage
+
+Frustration
+
+Delays in daily activities
+
+Reduced productivity
+
+3. 💡 Proposed Solution
+Overview
+FIND IT is an AI-powered application that helps users locate misplaced items by guiding their attention through intelligent scanning and focused detection.
+
+Tagline: “Find what’s right in front of you.”
+
+Core Features
+Guided item-based scanning
+
+AI-based object detection
+
+User-selected item detection system
+
+Custom item input
+
+Real-time detection with status feedback
+
+Accurate result-to-history tracking
+
+Community-based lost & found system
+
+Functional help and support system
+
+Language selection system
+
+Profile management system
+
+4. 🧠 Technology Stack
+Frontend
+Flutter (Mobile Application)
+
+React.js (Web Interface for community features)
+
+Backend
+Firebase Authentication
+
+Firebase Firestore
+
+Firebase Storage
+
+AI / Computer Vision
+YOLO (object detection)
+
+TensorFlow Lite
+
+OpenCV
+
+Additional AI
+NLP for custom item understanding
+
+Programming Languages
+Dart
+
+Kotlin / Java
+
+Python
+
+JavaScript
+
+5. 🎨 Color Palette
+Primary: #2E7D32
+
+Secondary: #A5D6A7
+
+Accent: #FFC107
+
+Background: #F1F8E9
+
+Text: #212121
+
+Buttons: #388E3C
+
+6. 📄 Page-by-Page Design
+1. Splash Screen
+Centered logo
+
+Tagline: “Find what’s right in front of you”
+
+Green gradient background
+
+2. Login / Sign Up Page
+Email and password fields
+
+Buttons:
+
+Login
+
+Sign Up
+
+Continue as Guest
+
+Forgot Password
+
+3. Sign Up Page
+Name, Email, Password
+
+Buttons:
+
+Create Account
+
+Back
+
+4. Home Page
+Greeting message
+
+Tagline: “Don’t search harder. Search smarter.”
+
+Buttons:
+
+Start Scanning
+
+Find My Item
+
+History
+
+Community
+
+Settings
+
+Help
+
+5. 📷 Scanning Page (Guided Misplaced Item Detection)
+Flow
+User taps Start Scanning
+
+App prompts: “What are you looking for?”
+
+User selects or enters item
+
+User confirms selection
+
+Camera opens
+
+Live detection begins
+
+Detection Behavior
+Clearly Visible Item
+Highlighted with bounding box
+
+Status: “Item found”
+
+Item in Clutter
+Highlighted among multiple objects
+
+Status: “Item found in clutter — focus here”
+
+Partially Visible Item
+Soft highlight
+
+Status: “Possible match — check closely”
+
+Slightly Obstructed Item
+Area indication
+
+Status: “Look around this area”
+
+Item Not Visible
+No detection
+
+Status:
+“Item not visible. Try adjusting objects or changing angle.”
+
+UI Elements
+Full-screen camera
+
+Detection highlight box
+
+Status message
+
+Confidence score
+
+Buttons:
+
+Start / Pause
+
+Capture
+
+Flash
+
+Back
+
+6. 🎯 Find My Item Page
+Options
+Phone
+
+Keys
+
+Wallet
+
+Earbuds
+
+Watch
+
+Custom Item
+
+Custom Item Feature
+Inputs:
+
+Description
+
+Color
+
+Size
+
+Buttons:
+
+Confirm / OK
+
+Cancel
+
+Behavior
+User inputs item details
+
+System processes input
+
+Matching object selected
+
+Camera opens
+
+Detection begins
+
+7. 🔍 Search Result Page
+Image preview
+
+Item name
+
+Confidence score
+
+Status message
+
+Buttons:
+
+Save Result
+
+Scan Again
+
+Go Home
+
+8. 🕘 History Page
+Each entry includes:
+
+Item name
+
+Date & time
+
+Confidence score
+
+Status
+
+Image preview
+
+Options:
+
+View
+
+Delete
+
+Clear All
+
+9. 🌍 Community Page
+Purpose
+Enable users to recover lost items through shared community interaction.
+
+Built-in Sample Listings
+Preloaded data is available when the user opens the community section.
+
+Sample Lost Items
+
+Black Wallet – Lost near park
+
+Car Keys – Lost in parking area
+
+White Earbuds – Lost in office
+
+Sample Found Items
+
+Brown Wallet – Found near bus stop
+
+Set of Keys – Found in garden
+
+Smartwatch – Found in café
+
+These entries help users understand how the system works and are labeled as demo content.
+
+Features
+Report Lost Item
+Upload image
+
+Enter description
+
+Add location
+
+Specify date
+
+Report Found Item
+Upload image
+
+Enter details
+
+Browse Listings
+View lost and found items
+
+Filter by:
+
+Location
+
+Item type
+
+Smart Matching System
+AI compares lost and found posts
+
+Suggests possible matches
+
+User Interaction
+Chat
+
+Call
+
+Email
+
+WhatsApp
+
+10. ⚙️ Settings Page
+Dark mode toggle
+
+Notifications control
+
+Sound toggle
+
+Language selection:
+
+English
+
+Hindi
+
+Spanish
+
+Logout
+
+11. ❓ Help / Tutorial Page
+Instructions
+Select item
+
+Start scanning
+
+Move camera slowly
+
+Follow highlights
+
+Tagline
+“Let the app guide your eyes.”
+
+Contact Support
+When the user taps Contact Support, a dedicated support screen opens displaying:
+
+Email: support.findit@gmail.com
+
+Phone: 0008333256
+
+WhatsApp: 0008333256
+
+Support Actions
+Email button opens mail application
+
+Call button opens dialer
+
+WhatsApp button opens chat
+
+12. 👤 Profile Page
+Displays
+Name
+
+Email
+
+Phone number
+
+Profile photo
+
+User Stats
+Total scans performed
+
+Items detected
+
+Last scan date
+
+Edit Profile
+Editable fields
+
+Save Changes
+
+Cancel
+
+13. 🔄 Application Flow
+Splash → Login → Home
+
+From Home:
+
+Start Scanning → Select Item → Detect → Result
+
+Find My Item → Input → Detect
+
+Community → Lost & Found
+
+History → View records
+
+Profile → Manage account
+
+Help → Guidance
+
+14. 🤖 AI Model Workflow
+Capture frames
+
+Process frames
+
+Apply selected item filter
+
+Detect object using AI model
+
+Generate confidence score
+
+Display result
+
+Store valid results in history
+
+15. 🔎 Detection Capabilities
+Visible object detection
+
+Clutter handling
+
+Partial visibility detection
+
+Obstruction awareness
+
+Real-time feedback
+
+16. 💾 Data Handling
+Only real detections stored
+
+Stored securely in Firebase
+
+Linked with user account
